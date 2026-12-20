@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+.checkout-container {
+  min-height: 100vh;
+  background-color: #F4F7FB;
+  padding: 30px 15px;
+  font-family: Arial, sans-serif;
+  color: #173B67;
+}
+
+.checkout-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.checkout-header h1 {
+  color: #3B82C4;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+.checkout-card {
+  max-width: 550px;
+  margin: auto;
+  padding: 30px;
+  background-color: #FFFFFF;
+  color: #173B67;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(59, 130, 196, 0.12);
+}
+
+.checkout-card h2 {
+  color: #3B82C4;
+}
+
+.checkout-card p,
+.checkout-card label {
+  color: #173B67;
+}
+
+.checkout-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.checkout-card label {
+  font-weight: bold;
+  margin: 12px 0 7px;
+}
+
+.checkout-card input,
+.checkout-card textarea,
+.checkout-card select {
+  width: 100%;
+  padding: 12px;
+  background-color: #FFFFFF;
+  color: #173B67;
+  border: 1px solid #B8D3EC;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.checkout-card input::placeholder,
+.checkout-card textarea::placeholder {
+  color: #7BA9D2;
+  opacity: 1;
+}
+
+.checkout-card input:focus,
+.checkout-card textarea:focus,
+.checkout-card select:focus {
+  outline: none;
+  border-color: #3B82C4;
+  box-shadow: 0 0 5px rgba(59, 130, 196, 0.2);
+}
+
+.checkout-card textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.place-order-btn {
+  margin-top: 25px;
+  padding: 14px;
+  border: none;
+  border-radius: 25px;
+  background-color: #3B82C4;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.place-order-btn:hover {
+  background-color: #173B67;
+}
+
+.place-order-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back-home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  color: #3B82C4;
+  text-decoration: none;
+}
+
+.checkout-message {
+  color: #D32F2F !important;
+  margin-top: 12px;
+}

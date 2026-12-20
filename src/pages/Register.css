@@ -1,0 +1,158 @@
+* {
+  box-sizing: border-box;
+}
+
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #F4F7FB;
+  padding: 25px 15px;
+  font-family: Arial, sans-serif;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 450px;
+  background: #FFFFFF;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(23, 59, 103, 0.12);
+}
+
+.register-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  color: #3B82C4;
+}
+
+.register-logo h1 {
+  color: #3B82C4;
+  font-size: 28px;
+}
+
+.register-card h2 {
+  text-align: center;
+  color: #173B67;
+  margin-top: 15px;
+}
+
+.register-card > p {
+  text-align: center;
+  color: #718096;
+  margin-bottom: 22px;
+}
+
+.register-card label {
+  display: block;
+  margin: 13px 0 7px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  outline: none;
+  background: #FFFFFF;
+  color: #333333;
+  color-scheme: light;
+}
+
+.register-card input::placeholder {
+  color: #94A3B8;
+}
+
+.register-card input:focus {
+  border-color: #3B82C4;
+  box-shadow: 0 0 0 3px rgba(59, 130, 196, 0.12);
+}
+
+.register-password {
+  display: flex;
+  align-items: center;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+
+.register-password:focus-within {
+  border-color: #3B82C4;
+}
+
+.register-password input {
+  border: none;
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.register-password input:focus {
+  box-shadow: none;
+}
+
+.register-password button {
+  display: flex;
+  align-items: center;
+  border: none;
+  background: transparent;
+  color: #3B82C4;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.register-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #3B82C4;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-button:hover {
+  background: #173B67;
+}
+
+.register-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.register-login {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.register-login p {
+  color: #718096;
+  font-size: 14px;
+}
+
+.register-login a {
+  color: #3B82C4;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register-login a:hover {
+  color: #173B67;
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .register-card {
+    padding: 25px 20px;
+  }
+}
