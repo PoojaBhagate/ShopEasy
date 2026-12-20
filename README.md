@@ -1,16 +1,60 @@
-# React + Vite
+ShopEasy – E-Commerce Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+ShopEasy is a full-stack e-commerce web application developed as an internship project.
 
-Currently, two official plugins are available:
+🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Frontend
 
-## React Compiler
+* React.js
+* Vite
+* HTML
+* CSS
+* JavaScript
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Backend
 
-## Expanding the Oxlint configuration
+* Node.js
+* Express.js
+* SQLite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+✨ Features
+
+* User Registration and Login
+* Forgot Password Page
+* Product Listing
+* Product Search and Category Filter
+* Shopping Cart
+* Checkout
+* Cash on Delivery
+* Order History
+* Order Details
+* Admin Dashboard
+* Product Management
+* Category Management
+* Order Management
+
+📁 Project Structure
+
+* src/ – React frontend
+* src/pages/ – Application pages
+* server/ – Node.js backend
+* public/ – Public assets
+
+⚙️ Installation
+
+1. Clone the repository.
+2. Install frontend dependencies using npm install.
+3. Install backend dependencies inside the server folder.
+4. Configure environment variables.
+5. Start the backend and frontend servers.
+
+👩‍💻 Developer
+
+Pooja Bhagate
+
+GitHub: https://github.com/PoojaBhagate
+
+📌 Project
+
+ShopEasy – Full Stack E-Commerce Website
